@@ -12,3 +12,13 @@ created_at: "2026-12-24"
 <![alt text](image.png) ![alt text](image-1.png)>
 
 **Total time spent: 3:30h**
+
+---
+
+# December 26: <journal KiCad>
+
+<Worked on the layout for the pcb fixed the buttons and the esp32>
+
+<![alt text](image-2.png)>
+
+**Total time spent: 1:00h**
