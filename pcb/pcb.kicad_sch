@@ -1882,6 +1882,139 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 181.61 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5daa92f9-7187-4c42-b6b3-53df125c0f67")
+	)
+	(junction
+		(at 113.03 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac7e9b43-56e7-4331-a4a0-99b5895aede6")
+	)
+	(junction
+		(at 132.08 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b855efd3-609d-4edb-9885-12cec825cdae")
 	)
 	(junction
 		(at 59.69 102.87)
@@ -1894,6 +2027,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd1a5778-11c8-41b3-abf6-b8510e71967d")
+	)
+	(junction
+		(at 172.72 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fee36bf6-46e3-487d-a3fc-771b6ec22f37")
 	)
 	(no_connect
 		(at 154.94 73.66)
@@ -1961,6 +2100,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 140.97) (xy 133.35 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3989b709-e5fb-4f7f-91e4-087de0d8cbaf")
+	)
+	(wire
+		(pts
 			(xy 128.27 86.36) (xy 128.27 77.47)
 		)
 		(stroke
@@ -1971,7 +2120,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 140.97) (xy 133.35 140.97)
+			(xy 130.81 140.97) (xy 132.08 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2021,16 +2170,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 86.36) (xy 173.99 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "817e8194-36bf-4a2c-98a5-8e43c7aa2da8")
-	)
-	(wire
-		(pts
 			(xy 69.85 93.98) (xy 69.85 102.87)
 		)
 		(stroke
@@ -2038,6 +2177,16 @@
 			(type default)
 		)
 		(uuid "9075f867-5281-497e-a9b2-d9693483da08")
+	)
+	(wire
+		(pts
+			(xy 113.03 109.22) (xy 107.95 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97aad995-66c3-4c0f-a614-762d2a1ebdaf")
 	)
 	(wire
 		(pts
@@ -2081,26 +2230,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 109.22) (xy 113.03 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbbd772a-87e2-4650-ba2a-340cedd55557")
-	)
-	(wire
-		(pts
-			(xy 170.18 93.98) (xy 173.99 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c37ffc36-2384-4c59-a272-2e3c6fbee5c5")
-	)
-	(wire
-		(pts
 			(xy 170.18 97.79) (xy 193.04 97.79)
 		)
 		(stroke
@@ -2121,13 +2250,33 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 118.11) (xy 147.32 120.65)
+			(xy 173.99 86.36) (xy 172.72 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e424828e-f6c8-44e0-a669-4e373c28a74d")
+		(uuid "dc9f908d-2e15-4f8d-8a45-3a882cf88052")
+	)
+	(wire
+		(pts
+			(xy 172.72 86.36) (xy 170.18 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e537c7b7-d76b-4742-9cec-48d4b3a7d101")
+	)
+	(wire
+		(pts
+			(xy 118.11 109.22) (xy 113.03 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e91de9-217b-4065-8dbe-a645d24029f9")
 	)
 	(wire
 		(pts
@@ -2141,13 +2290,23 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 100.33) (xy 193.04 101.6)
+			(xy 181.61 93.98) (xy 170.18 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f057d5c4-1111-4786-b8d3-5a2d3308aaac")
+		(uuid "f1cdbdc8-50c7-4f1e-bfc6-8f7f0337945b")
+	)
+	(wire
+		(pts
+			(xy 182.88 93.98) (xy 181.61 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f40cb5b7-8ece-49d9-94b2-10d866fedf48")
 	)
 	(wire
 		(pts
@@ -2240,7 +2399,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 109.22 90)
+		(at 118.11 109.22 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2251,7 +2410,7 @@
 		(fields_autoplaced yes)
 		(uuid "357df3d0-02f4-4935-83ab-a7145f9bb96b")
 		(property "Reference" "#PWR07"
-			(at 119.38 109.22 0)
+			(at 124.46 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2262,7 +2421,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 116.84 109.2199 90)
+			(at 121.92 109.2199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2273,7 +2432,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 109.22 0)
+			(at 118.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2284,7 +2443,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 109.22 0)
+			(at 118.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2295,7 +2454,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 109.22 0)
+			(at 118.11 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2399,7 +2558,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 147.32 120.65 180)
+		(at 147.32 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2410,7 +2569,7 @@
 		(fields_autoplaced yes)
 		(uuid "35f6f828-a096-4c22-b88a-0b49eab7b486")
 		(property "Reference" "#PWR05"
-			(at 147.32 116.84 0)
+			(at 147.32 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2421,7 +2580,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 147.32 125.73 0)
+			(at 147.32 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2431,7 +2590,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 120.65 0)
+			(at 147.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2442,7 +2601,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 120.65 0)
+			(at 147.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2453,7 +2612,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 147.32 120.65 0)
+			(at 147.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,6 +2788,84 @@
 			(project "pcb"
 				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 113.03 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "50937a62-4263-4da9-ab8f-eafecfbbb472")
+		(property "Reference" "#FLG02"
+			(at 113.03 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 113.03 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 113.03 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13e87cc2-3203-4cad-a7af-668f5b321547")
+		)
+		(instances
+			(project "pcb"
+				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -2837,10 +3074,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6e21ffb6-5698-4770-a8a2-2b494827af05")
 		(property "Reference" "BT1"
-			(at 136.5885 133.35 90)
+			(at 137.16 131.826 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2850,7 +3086,7 @@
 			)
 		)
 		(property "Value" "Battery_Cell"
-			(at 136.5885 135.89 90)
+			(at 137.16 133.096 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3241,7 +3477,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 101.6 0)
+		(at 193.04 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3249,10 +3485,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8a5499ce-6276-45fa-ba72-fa833946b97d")
 		(property "Reference" "#PWR09"
-			(at 193.04 107.95 0)
+			(at 186.69 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,7 +3498,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 106.68 0)
+			(at 191.77 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3273,7 +3508,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 101.6 0)
+			(at 193.04 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3284,7 +3519,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 101.6 0)
+			(at 193.04 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3295,7 +3530,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 101.6 0)
+			(at 193.04 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3319,7 +3554,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 173.99 93.98 270)
+		(at 182.88 93.98 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3330,7 +3565,7 @@
 		(fields_autoplaced yes)
 		(uuid "8cc2cc56-2ed5-4750-80c9-a264e693d1ef")
 		(property "Reference" "#PWR04"
-			(at 170.18 93.98 0)
+			(at 179.07 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +3576,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 177.8 93.9799 90)
+			(at 186.69 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3352,7 +3587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3363,7 +3598,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3374,7 +3609,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 173.99 93.98 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3391,6 +3626,83 @@
 			(project "pcb"
 				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 181.61 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4f1ccdd-2d9e-4594-a7dd-a947c02e6f49")
+		(property "Reference" "#FLG03"
+			(at 181.61 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 185.42 89.916 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 181.61 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "081a192d-8f15-4755-bd7e-d4d2409c68cd")
+		)
+		(instances
+			(project "pcb"
+				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -3469,6 +3781,162 @@
 			(project "pcb"
 				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 132.08 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b70cfd09-3247-4d2f-999a-e022882f67ba")
+		(property "Reference" "#FLG01"
+			(at 132.08 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 132.08 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 132.08 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c47386c0-1ace-4933-810e-9c21562e9e4a")
+		)
+		(instances
+			(project "pcb"
+				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 172.72 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c1ef2215-38c2-4933-b63b-4f5e40943560")
+		(property "Reference" "#FLG04"
+			(at 172.72 84.455 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 172.72 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 172.72 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9cbf3d1-59ce-4eef-afb3-bb44d48030d8")
+		)
+		(instances
+			(project "pcb"
+				(path "/8bd4a2f8-7ec9-4bbd-9191-eb4ae4fff8de"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
