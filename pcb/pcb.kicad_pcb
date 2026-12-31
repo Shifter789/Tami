@@ -1393,7 +1393,7 @@
 		(property "Reference" "BUZZER1"
 			(at 0 -4 0)
 			(layer "F.SilkS")
-			(uuid "1233380f-b3aa-43b7-9963-c505495c842d")
+			(uuid "8e2e3a69-1c77-413b-a0b6-9547e94a67db")
 			(effects
 				(font
 					(size 1 1)
@@ -1404,7 +1404,7 @@
 		(property "Value" "1207-P6.5MM"
 			(at 0 4 0)
 			(layer "F.Fab")
-			(uuid "d747279a-7ca3-498d-9d18-34329839a7a8")
+			(uuid "db9dd9a6-7e1b-4d21-a273-6386e5dbec5b")
 			(effects
 				(font
 					(size 1 1)
@@ -1416,7 +1416,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "61307d65-db48-452e-987b-ea8d2884b34b")
+			(uuid "b627ebb5-298b-43c6-ad8a-29b00a0c5977")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1427,7 +1427,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cd8e59cc-48ad-4409-9453-0cd707b5a7cf")
+			(uuid "210f3642-8e3c-4af6-94f1-982c96fa5c14")
 			(effects
 				(font
 					(size 1.27 1.27)
